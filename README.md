@@ -310,3 +310,7 @@ Built as a graduate capstone project (MIS 790-01, San Diego State University) an
 **Patricia Mae Santos**
 GRC Analyst · AI Governance · Risk & Compliance
 [LinkedIn](https://www.linkedin.com/in/patriciamaesantos/) · [ATAA Project](https://github.com/PatitaMae/ai-trust-audit-agent)
+
+## AI Disclosure
+
+This project was built with AI assistance. Claude (Anthropic) supported code development, debugging, and documentation. The Anthropic Claude API (`claude-sonnet-4-5`) is integrated as a functional component for AI-assisted risk explanation generation. All system design decisions, scoring logic, and analytical interpretations represent the original work of the author.
